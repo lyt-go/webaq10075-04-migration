@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>现场路线图册</title>
+  <link rel="stylesheet" href="./src/styles/global.css">
+</head>
+<body>
+  <main class="page" aria-labelledby="desk-title">
+    <nav class="page-actions">
+      <a href="./">返回工作台</a>
+      <a href="./route_duty">前往领队接收</a>
+    </nav>
+    <header class="page-head">
+      <div>
+        <h1 id="desk-title">现场路线图册</h1>
+        <p>核对已测绘的路段，再把选中的剖面发给领队。</p>
+      </div>
+    </header>
+    <div class="page-actions">
+      <label for="route">路线</label>
+      <select id="route">
+        <option value="north-slope" data-route-id="NORTH-SLOPE">北坡巡护线</option>
+        <option value="east-valley" data-route-id="EAST-VALLEY">东谷水源线</option>
+      </select>
+      <button class="btn" id="open" type="button">查看沿线剖面</button>
+    </div>
+    <section id="profile" aria-label="沿线剖面" aria-live="polite"></section>
+    <div class="page-actions">
+      <button class="btn primary" id="send" type="button" disabled>发给领队</button>
+      <output id="desk-status" role="status"></output>
+    </div>
+  </main>
+  <script type="module" src="./desk.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "station": "东谷补给站",
+  "listedOn": "2026-11-25",
+  "items": [
+    { "code": "R-10", "name": "净水备用包", "stock": 6, "maximum": 2 },
+    { "code": "R-46", "name": "样本便携箱", "stock": 3, "maximum": 1 },
+    { "code": "R-51", "name": "涉水提示牌", "stock": 8, "maximum": 4 },
+    { "code": "R-65", "name": "洁净采样瓶", "stock": 12, "maximum": 4 }
+  ]
+}

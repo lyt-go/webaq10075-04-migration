@@ -1,0 +1,11 @@
+{
+  "id": "EAST-VALLEY",
+  "revision": "EV-07",
+  "route": "东谷水源线",
+  "measuredOn": "2026-11-20",
+  "segments": [
+    { "name": "东谷入口", "meters": 380, "fromHeight": 112, "toHeight": 124, "surface": "土路" },
+    { "name": "一号水尺", "meters": 610, "fromHeight": 124, "toHeight": 161, "surface": "踏石" },
+    { "name": "补给站返回", "meters": 490, "fromHeight": 161, "toHeight": 105, "surface": "木栈道" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "station": "北坡补给点",
+  "listedOn": "2026-11-24",
+  "items": [
+    { "code": "R-10", "name": "净水备用包", "stock": 9, "maximum": 2 },
+    { "code": "R-22", "name": "路标维护套件", "stock": 6, "maximum": 3 },
+    { "code": "R-35", "name": "应急照明包", "stock": 5, "maximum": 2 }
+  ]
+}

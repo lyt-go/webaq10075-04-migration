@@ -1,0 +1,16 @@
+[
+  {
+    "id": "HZ-X91",
+    "title": "木桥护栏松动",
+    "district": "北坡",
+    "revision": "B-04",
+    "detailPath": "notice-board/north-bridge.json"
+  },
+  {
+    "id": "HZ-A17",
+    "title": "栈道警示牌倾斜",
+    "district": "东谷",
+    "revision": "E-03",
+    "detailPath": "notice-board/valley-board.json"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "NORTH-SLOPE",
+  "revision": "NS-12",
+  "route": "北坡巡护线",
+  "measuredOn": "2026-11-18",
+  "segments": [
+    { "name": "北坡入口", "meters": 520, "fromHeight": 116, "toHeight": 179, "surface": "碎石" },
+    { "name": "瞭望台折返", "meters": 860, "fromHeight": 179, "toHeight": 238, "surface": "土路" },
+    { "name": "溪桥返回", "meters": 680, "fromHeight": 238, "toHeight": 127, "surface": "木桥" }
+  ]
+}
